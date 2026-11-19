@@ -1,0 +1,6 @@
+{
+  "_nota": "Mapa único de carpetas. Ninguna ruta completa va escrita en otro sitio del código. Ejemplos con marcadores.",
+  "carpetaDeApps": "<RUTA_A_TU_CARPETA_DE_APPS>",
+  "carpetaDeEstaApp": "<RUTA_A_TU_CARPETA_DE_APPS>/<NOMBRE_DE_TU_APP>",
+  "carpetaDeDatos": "<RUTA_A_TU_CARPETA_DE_APPS>/<NOMBRE_DE_TU_APP>/data"
+}

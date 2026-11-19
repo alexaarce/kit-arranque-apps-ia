@@ -1,0 +1,21 @@
+{
+  "_nota": "Tokens de diseño: cambiar de estilo es cambiar este archivo. Valores de ejemplo (tema limpio y neutro).",
+  "color": {
+    "fondo": "#ffffff",
+    "texto": "#1a1a1a",
+    "acento": "#2557d6",
+    "ok": "#1b7a3d",
+    "aviso": "#8a5a00",
+    "error": "#b3261e"
+  },
+  "tipografia": {
+    "familia": "system-ui, sans-serif",
+    "cuerpo": "16px",
+    "minimo": "12px"
+  },
+  "espacio": {
+    "s": "4px",
+    "m": "8px",
+    "l": "16px"
+  }
+}

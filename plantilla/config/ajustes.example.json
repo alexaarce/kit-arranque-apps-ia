@@ -1,0 +1,22 @@
+{
+  "app": {
+    "nombre": "<NOMBRE_DE_TU_APP>",
+    "version": "0.1.0",
+    "idioma": "es",
+    "modo": "borrador"
+  },
+  "servidor": {
+    "host": "127.0.0.1",
+    "puerto": null,
+    "hostsPermitidos": ["127.0.0.1", "localhost", "[::1]"]
+  },
+  "ia": {
+    "activa": false,
+    "maxLlamadasPorDia": 100,
+    "registroConsumo": "data/consumo-ia.jsonl",
+    "carpetaPrompts": "prompts/"
+  },
+  "exportacion": {
+    "formatos": ["json", "csv", "md"]
+  }
+}

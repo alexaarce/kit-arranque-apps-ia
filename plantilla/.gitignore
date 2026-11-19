@@ -1,0 +1,23 @@
+# Secretos: nunca a git
+.env
+.env.*
+!.env.example
+config/credenciales/
+*.pem
+*.key
+
+# Datos locales
+data/
+*.log
+
+# Dependencias y compilados
+node_modules/
+__pycache__/
+.venv/
+vendor/
+dist/
+build/
+
+# Sistema
+.DS_Store
+Thumbs.db
