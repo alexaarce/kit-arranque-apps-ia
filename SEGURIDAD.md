@@ -21,8 +21,8 @@ Ninguna app es imposible de hackear. El objetivo es que sea **difícil**, que el
 - Valida el `Host` de cada petición contra una lista corta (`127.0.0.1:<puerto>`, `localhost:<puerto>`, `[::1]:<puerto>` y, si usas acceso remoto, tu dominio).
 
 ### 4. CSRF en `POST`, `PUT`, `PATCH` y `DELETE`
-- Todo método que cambia datos exige un token CSRF en la cabecera `X-CSRF-Token`.
-- El token se pide con un `GET` a una ruta como `/api/csrf`, va ligado a la sesión y se compara en tiempo constante. No se acepta en el cuerpo del formulario.
+- Todo método que cambia datos exige un token CSRF, que se acepta en la cabecera `X-CSRF-Token` o en el campo de formulario `_csrf`.
+- El token se pide con un `GET` a una ruta como `/api/csrf`, va ligado a la sesión y se compara en tiempo constante.
 - Se comprueba además `Origin` (o `Referer` si no hay `Origin`): si es ajeno, 403.
 - Fallo: 403 con un mensaje claro.
 
@@ -51,11 +51,11 @@ Si varias de tus apps necesitan login, **no pongas una cookie de sesión propia 
 - La cookie de sesión lleva `HttpOnly`, `Secure` y `SameSite=Strict`, no declara `Domain` y va firmada con un secreto que vive solo en el portal.
 - Por qué: las cookies no distinguen puertos. Dos apps en el mismo dominio se ven las cookies; una sola sesión compartida evita que cada app guarde y firme la suya, y deja un único sitio donde revisar, caducar y revocar.
 - Si una app necesita otra cookie propia (por ejemplo, una preferencia), lleva el nombre de la app como prefijo (`miapp_`), nunca un nombre genérico (`sesion`, `token`).
-- El acceso desde el propio ordenador sin login solo vale si la conexión es de loopback, el `Host` es uno de los locales y no hay cabeceras de acceso remoto. Si no, 403.
+- El acceso desde el propio computadora sin login solo vale si la conexión es de loopback, el `Host` es uno de los locales y no hay cabeceras de acceso remoto. Si no, 403.
 
 ## Acceso remoto con Tailscale (opcional)
 
-Si quieres abrir la app desde el móvil u otro ordenador **sin abrirla a internet**, una red privada como [Tailscale](https://tailscale.com) lo permite. Es opcional: sin él, la app sigue siendo solo local.
+Si quieres abrir la app desde el celular u otro computadora **sin abrirla a internet**, una red privada como [Tailscale](https://tailscale.com) lo permite. Es opcional: sin él, la app sigue siendo solo local.
 
 - La app **sigue escuchando en `127.0.0.1`**. Tailscale Serve la ofrece a tu red privada y apunta a `http://127.0.0.1:<puerto>`.
 - Tu dirección en la red privada tiene la forma `<TU_DOMINIO_TAILSCALE>`. Es un marcador: sustitúyelo en tu `.env`, nunca en un archivo que se suba a git.
@@ -63,7 +63,7 @@ Si quieres abrir la app desde el móvil u otro ordenador **sin abrirla a interne
 - Tailscale solo dice qué cuenta es; **no sustituye al login**. Quien entra por ahí pasa por la sesión central.
 - Con Serve, todo llega desde `127.0.0.1`, así que lo remoto se distingue por las cabeceras `X-Forwarded-*` y `Tailscale-User-Login`. Pruébalo simulando esas cabeceras.
 - Acepta solo las cuentas de una lista fuera de git (por ejemplo `<TUS_CUENTAS_PERMITIDAS>` en `.env`). Si la lista falta, **nadie entra por la red remota**.
-- Un modo "sin contraseña para probar" solo vale desde el propio ordenador, y las pruebas automáticas lo apagan.
+- Un modo "sin contraseña para probar" solo vale desde el propio computadora, y las pruebas automáticas lo apagan.
 - Añade el `Host` de Tailscale (`<TU_DOMINIO_TAILSCALE>:<puerto>`) a la lista de hosts válidos solo si activas esta opción.
 
 ## Si la app es para otras personas o está en internet

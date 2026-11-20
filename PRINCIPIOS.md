@@ -13,7 +13,7 @@ Una lista para usar **antes de empezar, durante el desarrollo y al cerrar**. Sir
 ## 2. Seguridad legal y de marca
 
 - Todo lo que se publica tiene que poder usarse en público sin problemas. Licencias claras, apuntadas y comprobables; si hay duda, no se usa.
-- **Herramientas de pago: decirlo antes** y proponer una alternativa gratuita o dejar un hueco preparado. El coste nunca se descubre después.
+- **Herramientas de pago: decirlo antes** y proponer una alternativa gratuita o dejar un hueco preparado. El costo nunca se descubre después.
 - **La identidad de la persona no se automatiza:** nada de voz de IA, clon ni avatar sin su decisión expresa. Se automatiza el trabajo, no a la persona.
 
 ## 3. No romper lo que ya funciona

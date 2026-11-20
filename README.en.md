@@ -28,6 +28,13 @@
 4. **Set up the environment:** copy `.env.example` to `.env` and fill it in on your machine only. `.env` never goes to git.
 5. **Build in small steps**, minimal version first, and review `SEGURIDAD.md` before calling the app done.
 
+## Central login
+
+- The template assumes a central access portal exists: a single session shared by all your apps.
+- The kit **does not include** that portal.
+- If you don't have one, use the app only locally (`127.0.0.1`), with no remote access.
+- The portal will be published as a separate template.
+
 ## Principles
 
 - A written, approved strategy before code.

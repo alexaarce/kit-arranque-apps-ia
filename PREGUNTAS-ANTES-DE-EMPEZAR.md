@@ -6,12 +6,12 @@ Contéstalas **antes** de que el asistente escriba código. Pídele que las haga
 
 1. **¿Para ti o para otra persona?**
    - Si es para otra: ¿quién la va a usar y con qué marca o estilo?
-   - Si es para ti: ¿qué estilo visual te gusta? ¿Enseña mucha información (tablas, estados) o poca?
+   - Si es para ti: ¿qué estilo visual te gusta? ¿Muestra mucha información (tablas, estados) o poca?
    - ¿Es privada o la van a usar clientes? Una app para clientes necesita además usuario, HTTPS, copia de seguridad y revisión de seguridad.
 2. **¿Qué problema resuelve y qué tiene que salir al final?** Una frase para el problema y una para el resultado esperado.
-3. **¿Quién la usa y en qué aparato?** Ordenador, móvil o los dos; si es de uso diario y corto o de procesos largos.
+3. **¿Quién la usa y en qué dispositivo?** Computadora, celular o los dos; si es de uso diario y corto o de procesos largos.
 4. **¿Qué datos toca y con qué se conecta?** ¿Hay datos personales o de trabajo? ¿Se conecta con calendario, correo, notas u otras apps? Por defecto, solo lectura; escribir solo lo que autorices; borrar, nunca sin tu OK.
-5. **¿Dónde vive y lleva IA?** Solo tu ordenador, tu red privada o internet. Si lleva IA: ¿con qué modelo hacemos la estrategia y cuál usará la app?
+5. **¿Dónde vive y lleva IA?** Solo tu computadora, tu red privada o internet. Si lleva IA: ¿con qué modelo hacemos la estrategia y cuál usará la app?
 
 ## Después de las respuestas
 
@@ -22,13 +22,13 @@ Contéstalas **antes** de que el asistente escriba código. Pídele que las haga
 ## Preguntas de apoyo
 
 ### Lenguaje y alojamiento
-- ¿Qué admite el sitio donde va a vivir? (Un alojamiento web compartido suele admitir solo PHP o páginas estáticas; Node y Python piden tu ordenador u otro servidor.)
+- ¿Qué admite el sitio donde va a vivir? (Un alojamiento web compartido suele admitir solo PHP o páginas estáticas; Node y Python piden tu computadora u otro servidor.)
 - Un solo lenguaje por app, salvo motivo escrito en la estrategia.
 - Si la app lleva IA y va a un alojamiento web, la clave del modelo se queda en el servidor, nunca en el JavaScript del navegador.
 
 ### Estilo y pantallas
-- **Modo completo** (procesos de varios pasos, estados, tareas largas, varias apps que se pasan datos) o **modo ligero** (uso diario y corto, pocas pantallas, sobre todo en móvil).
-- Principios válidos desde la primera pantalla: lo importante arriba; una pantalla, una tarea; botones con verbo ("Aprobar", "Exportar"); siempre se ve el estado de cada cosa; lo que borra, publica o gasta pide confirmación; los errores dicen qué pasó y qué hacer; lo que tarda enseña el avance.
+- **Modo completo** (procesos de varios pasos, estados, tareas largas, varias apps que se pasan datos) o **modo ligero** (uso diario y corto, pocas pantallas, sobre todo en celular).
+- Principios válidos desde la primera pantalla: lo importante arriba; una pantalla, una tarea; botones con verbo ("Aprobar", "Exportar"); siempre se ve el estado de cada cosa; lo que borra, publica o gasta pide confirmación; los errores dicen qué pasó y qué hacer; lo que tarda muestra el avance.
 - Avisa al asistente si hay una guía de estilo previa. No debe inventar soluciones gráficas sin consultarte.
 
 ### IA sin proveedor fijo
@@ -38,7 +38,7 @@ Contéstalas **antes** de que el asistente escriba código. Pídele que las haga
 - La IA propone; no escribe sobre tus datos buenos sin tu OK.
 
 ### Accesibilidad
-- Contraste mínimo 4,5 a 1 en texto normal; todo se usa con teclado; cada campo con su etiqueta; el color nunca es la única señal; funciona en móvil y se puede ampliar al 200 %.
+- Contraste mínimo 4,5 a 1 en texto normal; todo se usa con teclado; cada campo con su etiqueta; el color nunca es la única señal; funciona en celular y se puede ampliar al 200 %.
 
 ### Carpetas
 - Decide una carpeta raíz para tus apps y apunta las rutas en `config/rutas.json` (a partir del ejemplo), no repartidas por el código.

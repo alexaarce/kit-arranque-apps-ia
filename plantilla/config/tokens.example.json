@@ -1,5 +1,5 @@
 {
-  "_nota": "Tokens de diseño (colores, letra, espacios). No son claves ni contraseñas. Sustituye cada marcador por tu valor y guarda el resultado como tokens.json.",
+  "_nota": "Tokens de diseño (colores, letra, espacios). No son claves ni contraseñas. Reemplaza cada marcador por tu valor y guarda el resultado como tokens.json.",
   "color": {
     "fondo": "<TU_COLOR_FONDO>",
     "texto": "<TU_COLOR_TEXTO>",
