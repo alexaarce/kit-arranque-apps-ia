@@ -11,6 +11,7 @@
 | [`PREGUNTAS-ANTES-DE-EMPEZAR.md`](PREGUNTAS-ANTES-DE-EMPEZAR.md) | Questions to answer before writing any code (in Spanish). |
 | [`plantilla/`](plantilla/) | The folder you copy to start: assistant instructions (`CLAUDE.md` and `AGENTS.md`), `.gitignore`, `.env.example` and sample config. |
 | [`SEGURIDAD.md`](SEGURIDAD.md) | Minimum security rules for apps that run on your own machine, with optional remote access. |
+| [`PRINCIPIOS.md`](PRINCIPIOS.md) | Principles for deciding, building and closing an app, with a quick checklist (in Spanish). |
 | [`LICENSE`](LICENSE) | MIT. |
 
 ## Who it is for

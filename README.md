@@ -13,6 +13,7 @@ Un repositorio con cuatro piezas:
 | [`PREGUNTAS-ANTES-DE-EMPEZAR.md`](PREGUNTAS-ANTES-DE-EMPEZAR.md) | Las preguntas que se contestan antes de escribir una línea de código. |
 | [`plantilla/`](plantilla/) | La carpeta que copias para arrancar: instrucciones para el asistente (`CLAUDE.md` y `AGENTS.md`), `.gitignore`, `.env.example` y configuración de ejemplo. |
 | [`SEGURIDAD.md`](SEGURIDAD.md) | Reglas mínimas de seguridad para apps que corren en tu ordenador, con acceso remoto opcional. |
+| [`PRINCIPIOS.md`](PRINCIPIOS.md) | Principios para decidir, construir y cerrar una app, con lista rápida. |
 | [`LICENSE`](LICENSE) | MIT: úsalo, cámbialo y compártelo. |
 
 ## Para quién
